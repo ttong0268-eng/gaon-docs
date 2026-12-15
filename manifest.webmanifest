@@ -1,7 +1,7 @@
 {
-  "name": "가온 문서",
-  "short_name": "가온 문서",
-  "description": "아이패드에서 한글(HWP·HWPX) 문서를 열고 고쳐 PDF로 내보내는 문서 편집기",
+  "name": "섹시한글",
+  "short_name": "섹시한글",
+  "description": "아이패드에서 한글(HWP·HWPX) 문서를 열고 고쳐 PDF·HWPX로 내보내는 문서 편집기",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
